@@ -1,6 +1,6 @@
-# emonHP - Heat Pump Monitoring
+# emonHP2 - Heat Pump Monitoring
 
-**As of Aug 2026 emonHP2 hardware is not yet released**
+**As of October 2026 emonHP2 hardware is not yet released**
 
 ## Introduction
 
@@ -31,10 +31,10 @@ The board uses a STM32C031K6U microcontroller
 > [!NOTE]
 Setting up as an integrated emonHP system requires a Raspberry Pi 4 or 5. These expose extra UART ports on the 40-pin header which are not available on older versions.
 
-Connect the Raspberry Pi to the 40 pin header.
+Connect the Raspberry Pi to the 40 pin header. Connect your devices, and then supply power on the USB-C connector.
 
 > [!WARNING]
-Power must only be applied to one of the emonHP's USB-C port *or* the Raspberry Pi's power port, never both.
+Power must only be applied to the emonHP's USB-C port. The emonHP2 can not be powered from the Raspberry Pi.
 
 ### Connections 
 
@@ -42,12 +42,14 @@ Power must only be applied to one of the emonHP's USB-C port *or* the Raspberry 
 - Pulse: Signal 2 input - GPIO22 - Pin15 - soft-pull down enabled (NOT TESTED)
 - OneWire (DS18B20 ) - Signal 3 input - GPIO0*
 
+### Firmware & Raspberry Pi Setup
+
+The firmware for the onboard microcontroller can be found on [GitHub](https://github.com/openenergymonitor.org/emonhp-rs).
+
 \* Set `dtoverlay=w1-gpio,gpiopin=0` in `/boot/firmware/config.txt` to support OneWire on GPIO0
 
  - Push button - GPIO17 - pin11: set `push_btn = Button(17, pull_up=True, bounce_time=0.1, hold_time=5)` in `emonPiLCD2.py` 
 
-### Firmware & Rasi Setup 
+# Acknowledgements
 
-See firmware repo: https://github.com/openenergymonitor/emonhp-rs
-
-
+- Glyn Hudson and Trystan Lea at [OpenEnergyMonitor](https://openenergymonitor.org)
