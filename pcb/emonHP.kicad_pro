@@ -58,7 +58,20 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "solder_mask_bridge|136146427|134736076|59880de4-d07e-4f59-9513-36e9cc105cec|5c187c7e-35b6-4177-9f12-77748722fc2f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|179646427|83736076|5a04e087-d3d5-4642-ac33-d4b97efac6b3|5c187c7e-35b6-4177-9f12-77748722fc2f",
+          ""
+        ],
+        [
+          "solder_mask_bridge|189147527|147239676|0586f456-7b73-42cd-b824-9b83e4ee0654|5c187c7e-35b6-4177-9f12-77748722fc2f",
+          ""
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
