@@ -12726,7 +12726,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 26.67 359.41 0)
 			(effects
 				(font
@@ -12735,7 +12735,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 26.67 359.41 0)
 			(effects
 				(font
@@ -12744,7 +12744,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 26.67 359.41 0)
 			(effects
 				(font
@@ -16328,7 +16328,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 115.57 308.61 0)
 			(effects
 				(font
@@ -16337,7 +16337,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 115.57 308.61 0)
 			(effects
 				(font
@@ -16346,7 +16346,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 115.57 308.61 0)
 			(effects
 				(font
@@ -17976,7 +17976,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 26.67 308.61 0)
 			(effects
 				(font
@@ -17985,7 +17985,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 26.67 308.61 0)
 			(effects
 				(font
@@ -17994,7 +17994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 26.67 308.61 0)
 			(effects
 				(font
@@ -18722,7 +18722,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 88.9 224.79 0)
 			(effects
 				(font
@@ -18731,7 +18731,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 88.9 224.79 0)
 			(effects
 				(font
@@ -18740,7 +18740,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 88.9 224.79 0)
 			(effects
 				(font
@@ -20554,7 +20554,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 91.44 173.99 0)
 			(effects
 				(font
@@ -20563,7 +20563,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 91.44 173.99 0)
 			(effects
 				(font
@@ -20572,7 +20572,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 91.44 173.99 0)
 			(effects
 				(font
@@ -20581,7 +20581,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C3582477"
+		(property "LCSC" "523-OQ0312510000G"
 			(at 91.44 173.99 0)
 			(effects
 				(font

@@ -1779,7 +1779,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1792,7 +1792,7 @@
 				)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1805,7 +1805,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12052,7 +12052,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12065,7 +12065,7 @@
 				)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12078,7 +12078,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32272,7 +32272,7 @@
 				)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at -12.5 228.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32284,7 +32284,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at -12.5 228.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32296,7 +32296,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at -12.5 228.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39458,7 +39458,7 @@
 				)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 38.5 177.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39470,7 +39470,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 38.5 177.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39482,7 +39482,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 38.5 177.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40062,7 +40062,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Pheonix Contact"
+		(property "Manufacturer" "Amphenol Anytek"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40075,7 +40075,7 @@
 				)
 			)
 		)
-		(property "MPN" "5441359"
+		(property "MPN" "OQ0312510000G"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40088,7 +40088,7 @@
 				)
 			)
 		)
-		(property "Mouser" "651-5441359"
+		(property "Mouser" "523-OQ0312510000G"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40101,7 +40101,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3582477"
+		(property "LCSC" "523-OQ0312510000G"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
