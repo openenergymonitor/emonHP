@@ -13138,7 +13138,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1fe8f817-a58a-4d52-844e-770f11732696")
 		(property "Reference" "J4"
@@ -13203,7 +13203,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "20021121-00010C4LF"
+		(property "MPN" "20021121-00010D1LF"
 			(at 391.16 165.1 0)
 			(effects
 				(font
@@ -13212,7 +13212,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser" "649-202112100010C4LF"
+		(property "Mouser" "649-200211210010D1LF"
 			(at 391.16 165.1 0)
 			(effects
 				(font

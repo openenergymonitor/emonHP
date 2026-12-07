@@ -331,7 +331,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0402BRD075K1L"
+		(property "MPN" "RC0402FR-075K1L"
 			(at 231 278 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -343,7 +343,7 @@
 				)
 			)
 		)
-		(property "Mouser" "603-RT0402BRD075K1L"
+		(property "Mouser" "603-RC0402FR-075K1L"
 			(at 231 278 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16459,7 +16459,7 @@
 				)
 			)
 		)
-		(property "MPN" "2-1825910-7"
+		(property "MPN" "FSM16JH"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16472,7 +16472,7 @@
 				)
 			)
 		)
-		(property "Mouser" "506-2-1825910-7"
+		(property "Mouser" "506-FSM16JH"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34056,7 +34056,7 @@
 				)
 			)
 		)
-		(property "MPN" "20021121-00010C4LF"
+		(property "MPN" "20021121-00010D1LF"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34069,7 +34069,7 @@
 				)
 			)
 		)
-		(property "Mouser" "649-202112100010C4LF"
+		(property "Mouser" "649-200211210010D1LF"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34086,7 +34086,7 @@
 		(path "/1fe8f817-a58a-4d52-844e-770f11732696")
 		(sheetname "/")
 		(sheetfile "emonHP.kicad_sch")
-		(attr smd dnp)
+		(attr smd)
 		(fp_line
 			(start 1.765 3.17)
 			(end 1.765 3.235)
@@ -41463,7 +41463,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0402BRD075K1L"
+		(property "MPN" "RC0402FR-075K1L"
 			(at 231 285 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41475,7 +41475,7 @@
 				)
 			)
 		)
-		(property "Mouser" "603-RT0402BRD075K1L"
+		(property "Mouser" "603-RC0402FR-075K1L"
 			(at 231 285 0)
 			(layer "F.Fab")
 			(hide yes)
