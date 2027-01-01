@@ -4,19 +4,19 @@
 
 ## Introduction
 
-_emonHP V2_ is a system for monitoring heat pump operation. It is designed to work with [OpenEnergyMonitor](https://openenergymonitor.org), but can be used as a standalone system.
+_emonHP2_ is a system for monitoring heat pump operation. It is designed to work with [OpenEnergyMonitor](https://openenergymonitor.org), but can be used as a standalone system.
 
 The system provides the following interfaces:
 
 - MBUS
 - RS485
 - DHW, pulse, and OneWire (DS18B20 temperature) inputs
-- USB-C power 
+- USB-C power
 - 40-pin Raspberry Pi header
 - OLED I2C display
-- RFM69CW RF transceiver 
+- RFM69CW RF transceiver
 
-The board uses a STM32C031K6U microcontroller
+The board uses an STM32C031K6U microcontroller.
 
 ![emonHP2 PCB, top view with connections labelled](renders/top-annotated.png)
 
@@ -36,14 +36,14 @@ Signal inputs are 3.3 V logic. See [Raspberry Pi GPIO usage](#raspberry-pi-gpio-
 > [!NOTE]
 Setting up as an integrated emonHP system requires a Raspberry Pi 4 or 5. These expose extra UART ports on the 40-pin header which are not available on older versions.
 
-Connect the Raspberry Pi to the 40 pin header. Connect your devices, and then supply power on the USB-C connector.
+Connect the Raspberry Pi to the 40-pin header. Connect your devices, and then supply power on the USB-C connector.
 
 > [!WARNING]
-Power must only be applied to the emonHP's USB-C port. The emonHP2 can not be powered from the Raspberry Pi.
+Power must only be applied to the emonHP's USB-C port. The emonHP2 cannot be powered from the Raspberry Pi.
 
-### Connections 
+### Connections
 
-- DHW Status: Signal 1 input - GPIO27 - Pin 13 
+- DHW Status: Signal 1 input - GPIO27 - Pin 13
 - Pulse: Signal 2 input - GPIO22 - Pin 15 - soft-pull down enabled (NOT TESTED)
 - OneWire (DS18B20) - Signal 3 input - GPIO0*
 
@@ -84,8 +84,8 @@ The firmware for the onboard microcontroller can be found on [GitHub](https://gi
 
 \* Set `dtoverlay=w1-gpio,gpiopin=0` in `/boot/firmware/config.txt` to support OneWire on GPIO0
 
- - Push button - GPIO17 - pin11: set `push_btn = Button(17, pull_up=True, bounce_time=0.1, hold_time=5)` in `emonPiLCD2.py` 
+ - Push button - GPIO17 - pin11: set `push_btn = Button(17, pull_up=True, bounce_time=0.1, hold_time=5)` in `emonPiLCD2.py`
 
-# Acknowledgements
+## Acknowledgements
 
 - Glyn Hudson and Trystan Lea at [OpenEnergyMonitor](https://openenergymonitor.org)
