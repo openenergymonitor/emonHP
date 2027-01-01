@@ -105,7 +105,7 @@ RIGHT = [
     {"target": (173.25, 109.75), "title": "Push button",
      "lines": ["Pi GPIO17 (pin 11)"]},
     {"target": (181.69, 121.18), "title": "Raspberry Pi header",
-     "lines": ["Pin 1 here · Pi 4 or 5 only", "See GPIO table"]},
+     "lines": ["Pin 1 here · Pi 4 only", "See GPIO table"]},
     {"target": (176.0, 136.0), "title": "RFM69CW radio",
      "lines": ["SPI0 to the Pi"]},
     {"target": (190.5, 141.0), "title": "SMA · radio antenna",

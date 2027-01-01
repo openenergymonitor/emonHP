@@ -34,7 +34,7 @@ Signal inputs are 3.3 V logic. See [Raspberry Pi GPIO usage](#raspberry-pi-gpio-
 ### emonHP2
 
 > [!NOTE]
-Setting up as an integrated emonHP system requires a Raspberry Pi 4 or 5. These expose extra UART ports on the 40-pin header which are not available on older versions.
+Setting up as an integrated emonHP system requires a Raspberry Pi 4. It exposes extra UART ports on the 40-pin header which are not available on older versions.
 
 Connect the Raspberry Pi to the 40-pin header. Connect your devices, and then supply power on the USB-C connector.
 
