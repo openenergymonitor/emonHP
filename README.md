@@ -4,7 +4,7 @@
 
 ## About emonHP2
 
-The first emonHP, sold since 2022 and currently built on a Raspberry Pi 4 with the [emonHP mini interface board](https://github.com/openenergymonitor/emonhp_v1), supplies much of the data on [HeatpumpMonitor.org](https://heatpumpmonitor.org). It works well, but the interface board only handles the display, button, DHW input, temperature sensors and radio. The two buses that carry the important readings, M-Bus from the heat meter and Modbus (RS485) from the electricity meters, go through separate USB readers plugged into the Pi.
+The first emonHP, sold since 2022, supplies much of the data on [HeatpumpMonitor.org](https://heatpumpmonitor.org). It started as an emonBase, moved to the emonPi2 in July 2024, and since February 2025 has been a Raspberry Pi 4 with the [emonHP mini interface board](https://github.com/openenergymonitor/emonhp_v1). It works well, but the interface board only handles the display, button, DHW input, temperature sensors and radio. In every version, the two buses that carry the important readings, M-Bus from the heat meter and Modbus (RS485) from the electricity meters, have gone through separate USB readers plugged into the Pi.
 
 emonHP2 brings those interfaces onto one board. We're aiming to improve on the first version in these ways:
 
