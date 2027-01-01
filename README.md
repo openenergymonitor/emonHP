@@ -84,7 +84,7 @@ The firmware for the onboard microcontroller can be found on [GitHub](https://gi
 
 \* Add `dtoverlay=w1-gpio,gpiopin=22` and `dtoverlay=w1-gpio,gpiopin=0` to `/boot/firmware/config.txt` to enable OneWire on both inputs. Linux combines them, so sensors on either input appear together under `/sys/bus/w1/devices/` and software does not need to know which physical input a sensor is on.
 
- - Push button - GPIO17 - pin11: set `push_btn = Button(17, pull_up=True, bounce_time=0.1, hold_time=5)` in `emonPiLCD2.py`
+ - Push button - GPIO17 - pin 11: use the `unify-lcd` branch of emonPiLCD and set `button_gpio = 17` under `[general]` in `/etc/emonpilcd/emonpilcd.cfg`. See step 5 of [Setting up the Raspberry Pi](https://github.com/openenergymonitor/emonhp-rs#setting-up-the-raspberry-pi) in the firmware README.
 
 ## Acknowledgements
 
