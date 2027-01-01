@@ -10,7 +10,7 @@ The system provides the following interfaces:
 
 - MBUS
 - RS485
-- DHW, pulse, and OneWire (DS18B20 temperature) inputs
+- DHW status input and two OneWire (DS18B20 temperature) inputs
 - USB-C power
 - 40-pin Raspberry Pi header
 - OLED I2C display
@@ -44,8 +44,8 @@ Power must only be applied to the emonHP's USB-C port. The emonHP2 cannot be pow
 ### Connections
 
 - DHW Status: Signal 1 input - GPIO27 - Pin 13
-- Pulse: Signal 2 input - GPIO22 - Pin 15 - soft-pull down enabled (NOT TESTED)
-- OneWire (DS18B20) - Signal 3 input - GPIO0*
+- OneWire (DS18B20): Signal 2 input - GPIO22 - Pin 15*
+- OneWire (DS18B20): Signal 3 input - GPIO0 - Pin 27*
 
 ### Raspberry Pi GPIO usage
 
@@ -67,7 +67,7 @@ Power must only be applied to the emonHP's USB-C port. The emonHP2 cannot be pow
 | 38 | GPIO20 | STM32 SWCLK |
 | 11 | GPIO17 | Push button |
 | 13 | GPIO27 | Signal 1 input (DHW status) |
-| 15 | GPIO22 | Signal 2 input (pulse) |
+| 15 | GPIO22 | Signal 2 input (OneWire) |
 | 27 | GPIO0 | Signal 3 input (OneWire) |
 | 19 | GPIO10 | RFM69 MOSI (SPI0) |
 | 21 | GPIO9 | RFM69 MISO (SPI0) |
@@ -82,7 +82,7 @@ All GND pins are connected. Pins 1, 17, 28, 31, 35, 37 and 40 are not connected.
 
 The firmware for the onboard microcontroller can be found on [GitHub](https://github.com/openenergymonitor/emonhp-rs).
 
-\* Set `dtoverlay=w1-gpio,gpiopin=0` in `/boot/firmware/config.txt` to support OneWire on GPIO0
+\* Add `dtoverlay=w1-gpio,gpiopin=22` and `dtoverlay=w1-gpio,gpiopin=0` to `/boot/firmware/config.txt` to enable OneWire on both inputs. Linux combines them, so sensors on either input appear together under `/sys/bus/w1/devices/` and software does not need to know which physical input a sensor is on.
 
  - Push button - GPIO17 - pin11: set `push_btn = Button(17, pull_up=True, bounce_time=0.1, hold_time=5)` in `emonPiLCD2.py`
 
