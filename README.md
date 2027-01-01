@@ -1,6 +1,6 @@
 # emonHP2 - Heat Pump Monitoring
 
-**As of October 2026 emonHP2 hardware is not yet released**
+**The emonHP2 is now in production with the first units likely available in the OpenEnergyMonitor shop towards the end of March 2027.**
 
 ## Introduction
 
