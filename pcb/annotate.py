@@ -36,6 +36,7 @@ PILL = {
 }
 RED = (220, 38, 38)
 GREEN = (22, 163, 74)
+YELLOW = (234, 179, 8)
 
 # Terminal blocks (left edge): x, y of pin 1 in mm; pin 1 is the top pin.
 # Each pin is (colour, pill label, description); the title goes on pin 1's row.
@@ -48,7 +49,7 @@ TERMINALS = [
                  ("3v3", "3V3", "")],
     },
     {
-        "title": "Input 2 · Pulse",
+        "title": "Input 2 · OneWire DS18B20",
         "pin1": (108.0, 81.5),
         "pins": [("gnd", "GND", ""),
                  ("sig", "SIG", "Pi GPIO22 (pin 15)"),
@@ -93,7 +94,8 @@ RIGHT = [
                (GREEN, "Green: STM32 firmware status")]},
     {"target": (189.4, 77.0), "title": "MBus LED",
      "lines": [(GREEN, "Green: M-Bus power enabled"),
-               (RED, "Red: M-Bus fault (overcurrent)")]},
+               (YELLOW, "Yellow: M-Bus power disabled"),
+               (RED, "Flashing red: M-Bus overcurrent")]},
     {"target": (174.0, 78.5), "title": "RESET button",
      "lines": ["Resets the STM32"]},
     {"target": (176.0, 87.5), "title": "SWD header",
