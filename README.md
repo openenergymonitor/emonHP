@@ -2,6 +2,20 @@
 
 **The emonHP2 is now in production with the first units likely available in the OpenEnergyMonitor shop towards the end of March 2027.**
 
+## About emonHP2
+
+The first emonHP, sold since 2022 and currently built on a Raspberry Pi 4 with the [emonHP mini interface board](https://github.com/openenergymonitor/emonhp_v1), supplies much of the data on [HeatpumpMonitor.org](https://heatpumpmonitor.org). It works well, but the interface board only handles the display, button, DHW input, temperature sensors and radio. The two buses that carry the important readings, M-Bus from the heat meter and Modbus (RS485) from the electricity meters, go through separate USB readers plugged into the Pi.
+
+emonHP2 brings those interfaces onto one board. We're aiming to improve on the first version in these ways:
+
+- **M-Bus and RS485 on the board.** emonHP2 has its own M-Bus master (boost supply, current sensing and receive circuit) and an RS485 transceiver with surge protection. With no external USB readers or extension cables, the installation is much neater and there are fewer USB cables that could be dislodged.
+- **Fixed serial ports.** The buses connect to the Pi's hardware UARTs (`/dev/ttyAMA3` for Modbus, `/dev/ttyAMA5` or `/dev/ttyAMA4` for M-Bus), not to USB adapters. This removes the `ttyUSB`/`ttyACM` renumbering and by-id pinning that the first version sometimes needed.
+- **M-Bus fault handling.** An onboard STM32 microcontroller controls M-Bus power. It detects overcurrent (for example, a shorted or miswired bus), switches the bus off, flashes a fault LED and sends an interrupt to the Pi, so wiring faults are visible instead of just showing up as missing heat data.
+- **A supervisor for the Pi.** The same microcontroller shows a splash screen while the Pi boots, runs a watchdog, and can shut the system down safely and cut power to the Pi. Its [Rust firmware](https://github.com/openenergymonitor/emonhp-rs) is open source and can be flashed from the Pi over the 40-pin header, so no external programmer is needed.
+- **Same ecosystem.** It keeps the DHW status input, two OneWire temperature inputs (with ESD protection), OLED display, push button, RFM69 radio and USB-C power, and it still runs emonSD, emonHub and Emoncms, reporting to the same My Heatpump dashboards.
+
+emonHP2 requires a Raspberry Pi 4 or 5, which have the extra UARTs it uses.
+
 ## Introduction
 
 _emonHP2_ is a system for monitoring heat pump operation. It is designed to work with [OpenEnergyMonitor](https://openenergymonitor.org), but can be used as a standalone system.
