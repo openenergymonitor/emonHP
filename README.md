@@ -18,6 +18,10 @@ The system provides the following interfaces:
 
 The board uses a STM32C031K6U microcontroller
 
+![emonHP2 PCB, top view with connections labelled](renders/top-annotated.png)
+
+Signal inputs are 3.3 V logic. See [Raspberry Pi GPIO usage](#raspberry-pi-gpio-usage) for the full header pinout.
+
 ## Getting started
 
 ### Getting a board
@@ -25,6 +29,7 @@ The board uses a STM32C031K6U microcontroller
 - Purchase a heat pump monitoring system from the [OpenEnergyMonitor Shop](https://shop.openenergymonitor.com/)
 - Build your own!
   - With [KiCad](https://www.kicad.org/) installed, run `./generate.py` in the `pcb` directory (tested on Linux and macOS only) to generate manufacturing files (KiCad PCB, Gerbers, BoM).
+  - Run `./render.sh` in the `pcb` directory to regenerate the 3D renders in `renders/` (plan and angled views of the top and bottom, plus the labelled top view above).
 
 ### emonHP2
 
@@ -41,6 +46,37 @@ Power must only be applied to the emonHP's USB-C port. The emonHP2 can not be po
 - DHW Status: Signal 1 input - GPIO27 - Pin 13 
 - Pulse: Signal 2 input - GPIO22 - Pin15 - soft-pull down enabled (NOT TESTED)
 - OneWire (DS18B20 ) - Signal 3 input - GPIO0*
+
+### Raspberry Pi GPIO usage
+
+| Pin | GPIO | Function |
+|----:|------|----------|
+| 2, 4 | 5V | 5 V supply **to** the Pi, from the emonHP USB-C |
+| 3 | GPIO2 | I²C SDA (OLED header) |
+| 5 | GPIO3 | I²C SCL (OLED header) |
+| 7 | GPIO4 | UART3 TX → RS-485 |
+| 29 | GPIO5 | UART3 RX ← RS-485 |
+| 26 | GPIO7 | UART3 RTS, RS-485 driver enable |
+| 32 | GPIO12 | UART5 TX → M-Bus |
+| 33 | GPIO13 | UART5 RX ← M-Bus |
+| 8 | GPIO14 | UART0 TX → STM32 |
+| 10 | GPIO15 | UART0 RX ← STM32 |
+| 12 | GPIO18 | Interrupt from STM32 |
+| 18 | GPIO24 | STM32 reset |
+| 36 | GPIO16 | STM32 SWDIO |
+| 38 | GPIO20 | STM32 SWCLK |
+| 11 | GPIO17 | Push button |
+| 13 | GPIO27 | Signal 1 input (DHW status) |
+| 15 | GPIO22 | Signal 2 input (pulse) |
+| 27 | GPIO0 | Signal 3 input (OneWire) |
+| 19 | GPIO10 | RFM69 MOSI (SPI0) |
+| 21 | GPIO9 | RFM69 MISO (SPI0) |
+| 23 | GPIO11 | RFM69 SCK (SPI0) |
+| 16 | GPIO23 | RFM69 chip select |
+| 22 | GPIO25 | RFM69 IRQ |
+| 24 | GPIO8 | RFM69 reset |
+
+All GND pins are connected. Pins 1, 17, 28, 31, 35, 37 and 40 are not connected.
 
 ### Firmware & Raspberry Pi Setup
 
