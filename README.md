@@ -44,8 +44,8 @@ Power must only be applied to the emonHP's USB-C port. The emonHP2 can not be po
 ### Connections 
 
 - DHW Status: Signal 1 input - GPIO27 - Pin 13 
-- Pulse: Signal 2 input - GPIO22 - Pin15 - soft-pull down enabled (NOT TESTED)
-- OneWire (DS18B20 ) - Signal 3 input - GPIO0*
+- Pulse: Signal 2 input - GPIO22 - Pin 15 - soft-pull down enabled (NOT TESTED)
+- OneWire (DS18B20) - Signal 3 input - GPIO0*
 
 ### Raspberry Pi GPIO usage
 
