@@ -10,7 +10,7 @@ The system provides the following interfaces:
 
 - MBUS
 - RS485
-- DHW, pulse, and OneWire (DS218B20 temperature) inputs
+- DHW, pulse, and OneWire (DS18B20 temperature) inputs
 - USB-C power 
 - 40-pin Raspberry Pi header
 - OLED I2C display
@@ -80,7 +80,7 @@ All GND pins are connected. Pins 1, 17, 28, 31, 35, 37 and 40 are not connected.
 
 ### Firmware & Raspberry Pi Setup
 
-The firmware for the onboard microcontroller can be found on [GitHub](https://github.com/openenergymonitor.org/emonhp-rs).
+The firmware for the onboard microcontroller can be found on [GitHub](https://github.com/openenergymonitor/emonhp-rs).
 
 \* Set `dtoverlay=w1-gpio,gpiopin=0` in `/boot/firmware/config.txt` to support OneWire on GPIO0
 
